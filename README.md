@@ -1,7 +1,8 @@
 # Self Introduction Video
 
 Name: Raghav Gupta  
-Branch: Computer Engineering  
+Reg No: 24BCE10427
+Branch: CSE-CORE
 Year: 2nd Year  
 
 ## Self Introduction Video
